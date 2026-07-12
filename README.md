@@ -43,6 +43,9 @@ Card Studio 是 IdeaSeek 打造的开源微信电子名片小程序前端，基�
 - `pages/settings/index`：设置页说明
 - `pages/privacy/index`：服务协议与隐私政策页
 
+## 演示地址
+微信搜索 智寻名片 小程序
+
 ## 技术栈
 
 - `uni-app`
