@@ -1,0 +1,20 @@
+{
+  "name": "智寻名片",
+  "appid": "wxefb85e5176df7758",
+  "description": "智寻科技电子名片",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "mp-weixin": {
+    "appid": "wxefb85e5176df7758",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "minified": true,
+      "ignoreDevUnusedExport": true,
+      "ignoreUploadUnusedExport": true
+    },
+    "lazyCodeLoading": "requiredComponents",
+    "usingComponents": true,
+    "__usePrivacyCheck__": true
+  }
+}

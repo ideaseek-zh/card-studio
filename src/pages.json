@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "path": "pages/entry/index",
+      "style": {
+        "navigationBarTitleText": "智寻名片 - 开始制作名片",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/cards/index",
+      "style": {
+        "navigationBarTitleText": "智寻名片 - 我的名片"
+      }
+    },
+    {
+      "path": "pages/cards/edit",
+      "style": {
+        "navigationBarTitleText": "智寻名片 - 编辑名片"
+      }
+    },
+    {
+      "path": "pages/card/detail",
+      "style": {
+        "navigationBarTitleText": "智寻名片 - 名片详情"
+      }
+    },
+    {
+      "path": "pages/stats/index",
+      "style": {
+        "navigationBarTitleText": "智寻名片 - 数据统计"
+      }
+    },
+    {
+      "path": "pages/settings/index",
+      "style": {
+        "navigationBarTitleText": "智寻名片 - 设置"
+      }
+    },
+    {
+      "path": "pages/privacy/index",
+      "style": {
+        "navigationBarTitleText": "用户服务协议及隐私政策"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "智寻名片",
+    "navigationBarBackgroundColor": "#f8f1e7",
+    "backgroundColor": "#f2ede4"
+  },
+  "tabBar": {
+    "color": "#7c84a6",
+    "selectedColor": "#3f61ff",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/entry/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/cards/index",
+        "text": "我的名片"
+      },
+      {
+        "pagePath": "pages/stats/index",
+        "text": "数据统计"
+      },
+      {
+        "pagePath": "pages/settings/index",
+        "text": "设置"
+      }
+    ]
+  },
+  "subPackages": []
+}
