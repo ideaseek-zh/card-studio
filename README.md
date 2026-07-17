@@ -194,5 +194,4 @@ card-studio/
 
 ## 致谢
 
-Card Studio 由 IdeaSeek 珠海市智寻科技有限公司（官网：https://www.ideaseek.cn）发起并整理开源，希望能帮助正在做微信名片、企业展示、私域获客与客户沉淀产品的团队更快起步。
-
+Card Studio 由 IdeaSeek 珠海市智寻科技有限公司（官网：[https://www.ideaseek.cn](https://www.ideaseek.cn)）发起并整理开源，希望能帮助正在做微信名片、企业展示、私域获客与客户沉淀产品的团队更快起步。
